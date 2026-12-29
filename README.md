@@ -3,6 +3,17 @@
 **Student** · Thota Sathwika  
 **Tool used** · Microsoft Excel  
 **Version** · 4.0.0
+## Download Interactive Excel Dashboard
+
+[📥 Download Excel Dashboard](https://github.com/ThotaSathwika/amazon-india-sales-dashboard/raw/refs/heads/main/dashboard/Amazon_India_Management_Dashboard.xlsx)
+
+[📊 View Dashboard Preview](screenshots/dashboard.png)
+
+[📄 View Dashboard PDF](screenshots/dashboard.pdf)
+
+> GitHub may display a file preview limitation.
+> Download the Excel workbook and open it in Microsoft Excel
+> to explore interactive filters, charts, KPIs and insights.
 
 [Excel dashboard](dashboard/Amazon_India_Management_Dashboard.xlsx) · [One-page PDF](screenshots/dashboard.pdf) · [Filter guide](docs/DYNAMIC_FILTER_GUIDE.md) · [Validation report](docs/VALIDATION_REPORT.md)
 
