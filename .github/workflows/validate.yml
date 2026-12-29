@@ -1,0 +1,22 @@
+name: Validate dashboard package
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Check publishing script syntax
+        run: bash -n scripts/publish.sh
+      - name: Verify workbook, data and required deliverables
+        run: python3 scripts/validate_repository.py

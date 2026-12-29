@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you refer to this project, please cite it as below."
+title: "Amazon India Sales Dashboard"
+type: software
+authors:
+  - family-names: Thota
+    given-names: Sathwika
+version: "4.0.0"
+date-released: "2026-12-29"
+license: MIT
+abstract: "An educational Excel dashboard that analyzes order-level sales, profit, product performance, order status, payment, fulfillment and shipping geography. See NOTICE.md for the scope of the MIT license."
+keywords:
+  - Excel
+  - data-analysis
+  - dashboard
+  - ecommerce
+  - data-visualization

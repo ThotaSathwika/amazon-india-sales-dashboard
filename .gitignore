@@ -1,0 +1,15 @@
+# Excel temporary lock files and desktop metadata
+~$*.xlsx
+~$*.xlsm
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python validation artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local archives and transient files
+*.zip
+*.tmp
